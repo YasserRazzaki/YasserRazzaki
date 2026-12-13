@@ -74,6 +74,14 @@ I enjoy bridging the gap between business needs and technical architecture—whe
 | **📄 CVMatch** | Semantic resume optimization tool that extracts job keywords, calculates compatibility scores, and tailors resume content. | `Next.js` `TypeScript` `Gemini API` | [Live App](https://candidat-three.vercel.app) |
 | **💸 BonsComptes** | Shared expense management web app with debt settlement optimization, custom splits, and integer-cent precision arithmetic. | `Next.js` `TypeScript` `PostgreSQL` `Supabase` | [Live App](https://projet-bonscomptes.vercel.app) |
 | **🦀 Krabs** | Student-focused local venue discovery platform in Montpellier with an interactive map, category filters, and an admin portal. | `Angular` `Ionic` `TypeScript` `Supabase` | [Live App](https://krabs-frontend.vercel.app) |
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YasserRazzaki&show_icons=true&theme=tokyonight&hide_border=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YasserRazzaki&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
